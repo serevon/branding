@@ -8,7 +8,7 @@ before=$(shasum -a 256 ./*.svg)
 tools/build.sh
 [ "$before" = "$(shasum -a 256 ./*.svg)" ] || { echo "FAIL rebuild changed an SVG"; fail=1; }
 for f in serevon-mark-bone-on-black.svg serevon-mark-black-on-bone.svg serevon-mark-bone.svg serevon-mark-black.svg \
-         banner.svg banner-light.svg banner-animated.svg banner-animated-light.svg serevon-avatar-1024.png; do
+         banner.svg banner-light.svg banner-animated.svg banner-animated-light.svg serevon-avatar-1024.png serevon-mark-64.png serevon-mark-16.png; do
   [ -f "$f" ] || { echo "FAIL missing $f"; fail=1; }
 done
 for f in ./*.svg; do

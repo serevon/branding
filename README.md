@@ -55,5 +55,5 @@ tools/check.sh   # rebuild twice and check every file is present, valid and repr
 ## Licence
 
 - The SEREVON name, mark and banners are covered by the [trademark policy](https://github.com/serevon/serevon/blob/main/TRADEMARKS.md), not by the GPL.
-- The tools in `tools/` are GPL-3.0, like SEREVON.
+- The tools in `tools/` are GPL-3.0, like SEREVON: [`LICENSE`](./LICENSE).
 - Michroma is licensed under the SIL Open Font License 1.1: [`fonts/OFL.txt`](./fonts/OFL.txt).

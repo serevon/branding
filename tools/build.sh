@@ -3,7 +3,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 mkdir -p .build
-swiftc -O tools/outline.swift -o .build/outline 2>/dev/null
+swiftc -O tools/outline.swift -o .build/outline
 python3 -I tools/mark.py .build/outline
 png() { # <svg> <size> <out.png>
   qlmanage -t -s "$2" -o .build "$1" >/dev/null 2>&1
